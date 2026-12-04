@@ -1,6 +1,7 @@
 package Revision;
 
 import java.util.Arrays;
+import java.util.HashSet;
 
 public class ProductOfArrayExceptItSelf {
     static void main(String[] args) {
@@ -10,6 +11,7 @@ public class ProductOfArrayExceptItSelf {
     }
 
     private static int[] productExceptSelf(int[] nums) {
+        
         int[] ans = new int[nums.length];
 
         int prefix = 1;
