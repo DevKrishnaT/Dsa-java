@@ -29,6 +29,5 @@ public class Subsets {
         subsset.remove(subsset.size() - 1);
         subsetsFormer(list, nums, subsset, idx + 1, n);
 
-
     }
 }
