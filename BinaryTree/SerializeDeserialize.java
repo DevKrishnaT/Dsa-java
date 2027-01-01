@@ -1,7 +1,5 @@
 package BinaryTree;
 
-import java.sql.SQLOutput;
-import java.util.Arrays;
 
 public class SerializeDeserialize {
 
@@ -37,7 +35,7 @@ public class SerializeDeserialize {
 
 
         return construct(nums);
-        
+
     }
 
     static int index = 0;
